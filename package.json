@@ -1,0 +1,10 @@
+{
+  "name": "@dreamnet/nostr-receipt-mesh",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency Nostr crosses for MemFile hash-only receipts, University NIP-58 P.O.E. badges, Cleon NIP-46 remote bunker signing, and 21+ Cannabis omnichannel guards.",
+  "scripts": {
+    "test": "node --test test/nostr-mesh.test.mjs"
+  }
+}
